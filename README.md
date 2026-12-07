@@ -8,7 +8,7 @@
 
 Graphic Designer · Illustrator · Studying to be a Developer
 
-I make silly little things, depends on my mood
+I make silly little things, depends on my mood.
 
 <a href="https://jjoventura.github.io/jjosworks.github.io/">
 <img src="https://img.shields.io/badge/Portfolio-24142e?style=for-the-badge&logo=github&logoColor=e8dff5">
@@ -27,7 +27,7 @@ Hello, I'm Jo. I'm a freelance graphic designer and illustrator that is working 
 
 <div align="center">
   
-✧ My Creative Arsenal ✧
+✧ Creative Arsenal ✧
 
 <div align="center">
 
@@ -41,7 +41,7 @@ Hello, I'm Jo. I'm a freelance graphic designer and illustrator that is working 
 
 <div align="center">
 <img src="https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUyenp6NzZ3ZTVhdW5wNDF1eDFzbXE2cnQ0bDRjeHZ4azJ3NGhvamE1NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7NoNw4pMNTvgc/200w.gif" width="180" alt="Animated gothic aesthetic GIF" /> <br>
-Random projects for fun and to build my portfolio.</br>
+Making Random projects for fun and building my portfolio.</br>
 
 </div>
 
