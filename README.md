@@ -37,7 +37,7 @@ Hello, I'm Jo. I'm a freelance graphic designer and illustrator that is working 
 <img src="https://img.shields.io/badge/Basic_Coding-49345f?style=for-the-badge">
 
 </div>
-🦇 Currently Creating...
+🦇 Current Activities...
 
 <div align="center">
 <img src="https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUyenp6NzZ3ZTVhdW5wNDF1eDFzbXE2cnQ0bDRjeHZ4azJ3NGhvamE1NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7NoNw4pMNTvgc/200w.gif" width="180" alt="Animated gothic aesthetic GIF" /> <br>
